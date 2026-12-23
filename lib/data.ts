@@ -29,7 +29,7 @@ export const experiences: Experience[] = [
   {
     id: "cgi",
     company: "CGI",
-    position: "Junior Software Developer (Co-op)",
+    position: "Junior Software Developer",
     status: "incoming",
     period: "Jan 2027",
     location: "Markham, Ontario",

@@ -40,13 +40,13 @@ export const experiences: Experience[] = [
     id: "beacon",
     company: "BEACON Research Group · Toronto Metropolitan University",
     position: "Software Engineer",
-    status: "current",
-    period: "May 2026 – Present",
+    status: "past",
+    period: "May 2026 – Dec 2026",
     location: "Toronto, Ontario",
     highlights: [
-      "Developed Python microservices for a Kafka-based smart-building platform, processing real-time sensor data for analytics and machine-learning workflows.",
-      "Built Kafka-to-PostgreSQL ingestion services using SQLAlchemy, automating database schema initialization and persisting telemetry and analytics metadata.",
-      "Containerized and integrated backend services with Docker Compose within an 11 - microservice architecture.",
+      "Developed Python microservices for a Kafka-based smart-building platform that processed data from 14,000+ building automation points for real-time analytics and machine learning.",
+      "Built services that stored Kafka telemetry and analytics metadata in PostgreSQL, using SQLAlchemy to initialize the database schema automatically.",
+      "Integrated 11 microservices with Docker Compose. Automating dependency management and database configuration cut deployment setup time by about 50%.",
     ],
     technologies: ["Python", "Apache Kafka", "PostgreSQL", "SQLAlchemy", "Docker Compose", "Git"],
     link: "https://www.torontomu.ca/beacon/",
@@ -54,14 +54,14 @@ export const experiences: Experience[] = [
   {
     id: "opg",
     company: "Ontario Power Generation",
-    position: "Security Operations Center (SOC) Analyst",
+    position: "Cybersecurity Operations Intern",
     status: "past",
     period: "Sep 2025 – Apr 2026",
     location: "Toronto, Ontario",
     highlights: [
-      "Investigated 50+ phishing reports weekly using Cofense Reporter, Microsoft Defender, VirusTotal, and Microsoft Sentinel to identify malicious indicators and assess organizational risk.",
-      "Correlated and enriched hundreds of indicators of compromise (IOCs) using threat intelligence sources, Splunk, and KQL, documenting findings and tracking security incidents through ServiceNow.",
-      "Built Python scripts to automate IOC parsing, normalization, and reputation lookups, reducing repetitive triage effort by approximately 30%.",
+      "Investigated 50+ phishing reports each week using Cofense Reporter, Microsoft Defender, VirusTotal, and Microsoft Sentinel. Used KQL to identify false positives and escalated high-severity incidents to Tier 2 analysts with timelines of indicators of compromise (IOCs).",
+      "Correlated and enriched hundreds of IOCs using threat intelligence sources, Splunk, and KQL, documenting findings and tracking security incidents through ServiceNow.",
+      "Wrote Python scripts to parse and normalize IOCs and look up their reputations, reducing manual phishing triage effort by about 30%.",
       "Provisioned privileged accounts using CyberArk, supporting secure access management and administrative access controls.",
     ],
     technologies: ["Microsoft Sentinel", "Microsoft Defender", "Cofense Reporter", "Splunk", "KQL", "Python", "VirusTotal", "Wireshark", "CyberArk", "ServiceNow", "Microsoft Office"],
@@ -78,6 +78,7 @@ export const experiences: Experience[] = [
       "Developed NLP preprocessing pipelines using spaCy and NLTK to clean, normalize, and prepare large text datasets for analysis.",
       "Applied existing machine learning and NLP models to processed datasets to identify patterns, extract research insights, and visualize findings with Matplotlib.",
       "Automated internal workflows using JavaScript and Google Apps Script, reducing manual effort by 70% and improving data reliability.",
+      "Synced research records from Google Sheets to Google Docs to automate CV updates for grant applications, saving 6+ hours per week.",
     ],
     technologies: ["Python", "JavaScript", "scikit-learn", "PyTorch", "Hugging Face Transformers", "Git", "GitHub", "Google Apps Script"],
     link: "https://www.torontomu.ca/tedrogersschool/cybersecurity-research-lab/",
@@ -104,7 +105,7 @@ export const projects: Project[] = [
     description: "A Chrome extension that makes YouTube recommendations easier to understand through topic and sentiment analysis.",
     features: [
       "Led a four-person team, using Manifest V3 content scripts and service workers to coordinate inference and visualize results.",
-      "Built a Flask API with a fine-tuned BERT model for 26-class topic classification and Google Cloud Natural Language for sentiment analysis.",
+      "Built a Flask API that classifies recommendations into 26 topics with a fine-tuned BERT model and uses the Google Cloud Natural Language API to analyze sentiment.",
     ],
     tech: ["Python", "Flask", "PyTorch", "BERT", "JavaScript", "HTML/CSS"],
     github: "https://github.com/e-laflamme/Algoware",
@@ -117,7 +118,7 @@ export const projects: Project[] = [
     name: "Lumina",
     description: "A real-time collaborative drawing application with shared strokes, live cursors, and presence awareness.",
     features: [
-      "Synchronizes drawing events and user presence for up to 200 concurrent users.",
+      "Used Supabase Realtime to keep drawing events and user presence in sync across 200 concurrent users.",
       "Built with Next.js, TypeScript, and Supabase Realtime and Auth.",
     ],
     tech: ["Next.js", "TypeScript", "Supabase", "Tailwind CSS"],
@@ -174,13 +175,13 @@ export const education = {
   degree: "B.Sc. (Hons) in Computer Science, Co-op",
   graduation: "Expected Apr 2028",
   gpa: "3.97 / 4.33",
-  coursework: ["Data Structures & Algorithms", "Artificial Intelligence I", "Discrete Mathematics"],
+  coursework: ["Data Structures & Algorithms", "Software Engineering", "Machine Learning", "Database Systems", "Artificial Intelligence I", "Discrete Mathematics"],
 };
 
 export const skillGroups = [
   {
     label: "Languages",
-    skills: ["Python", "Java", "JavaScript", "TypeScript", "SQL", "C/C++", "Bash", "HTML/CSS"],
+    skills: ["Python", "Java", "JavaScript", "TypeScript", "SQL", "C", "C++", "Bash", "HTML/CSS"],
   },
   {
     label: "Frameworks & libraries",
@@ -188,7 +189,7 @@ export const skillGroups = [
   },
   {
     label: "Tools & platforms",
-    skills: ["Git", "GitHub", "Docker", "Kafka", "PostgreSQL", "Linux/Unix", "Supabase", "MySQL", "MongoDB", "AWS", "Jupyter Notebook", "Power BI", "Vercel"],
+    skills: ["Git", "GitHub", "GitHub Actions", "Codex", "Docker", "Kafka", "PostgreSQL", "Linux/Unix", "Supabase", "MySQL", "MongoDB", "AWS", "Jupyter Notebook", "Power BI", "Vercel"],
   },
 ];
 
